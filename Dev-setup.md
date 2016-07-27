@@ -4,7 +4,7 @@
 
 1. Run `install.sh`
 
-1. Add this to bashrc: (Get the keys and tokens from Heroku)
+1. Add these environment variables to your bashrc: (Get the keys and tokens from Heroku)
  ```bash
  export ENG_OPS_DJANGO_SECRET_KEY='<key>'
  export ENG_OPS_GITHUB_KEY="<key>"
